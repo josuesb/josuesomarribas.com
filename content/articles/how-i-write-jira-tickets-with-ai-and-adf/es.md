@@ -11,7 +11,7 @@ tags: ["Jira", "Atlassian Document Format", "IA"]
 audio: ""
 sourceImage: ""
 imageAlt: ""
-image: ""
+image: "/images/blog/default-cover-1400.webp"
 canonical: ""
 featured: false
 downloadUrl: ""
