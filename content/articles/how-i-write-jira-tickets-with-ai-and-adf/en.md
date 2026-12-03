@@ -10,8 +10,8 @@ cluster: "portfolio-projects-case-studies"
 tags: ["Jira", "Atlassian Document Format", "AI"]
 audio: ""
 sourceImage: ""
-imageAlt: ""
-image: "/images/blog/default-cover-1400.webp"
+imageAlt: "A JSON block branches into document nodes and becomes a ticket with checkboxes."
+image: "/images/blog/how-i-write-jira-tickets-with-ai-and-adf-1400.webp"
 canonical: ""
 featured: false
 downloadUrl: ""

@@ -10,8 +10,8 @@ cluster: "portfolio-projects-case-studies"
 tags: ["Jira", "Atlassian Document Format", "IA"]
 audio: ""
 sourceImage: ""
-imageAlt: ""
-image: "/images/blog/default-cover-1400.webp"
+imageAlt: "Un bloque JSON se divide en nodos de documento y se convierte en un ticket con casillas."
+image: "/images/blog/how-i-write-jira-tickets-with-ai-and-adf-1400.webp"
 canonical: ""
 featured: false
 downloadUrl: ""
