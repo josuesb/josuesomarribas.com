@@ -66,6 +66,12 @@
 .jiraFeature h3{font-size:var(--type-card-title);line-height:var(--leading-heading)}
 .jiraFeature>div>p:not(.productCategory){margin:0;font-size:var(--type-body);line-height:var(--leading-body);color:#4a453e}
 .jiraLinks{display:flex;flex-direction:column;align-items:flex-start;padding:16px 24px 16px 0;color:#071e59}
+.adfPreview{display:grid;place-items:center;padding:16px;background:#e8edf7}
+.adfDocument{display:grid;gap:6px;width:100%;max-width:224px;padding:10px;border:1px solid #c6d1e6;border-radius:6px;background:#fff;color:#071e59;font-size:var(--type-caption);line-height:var(--leading-ui)}
+.adfDocument strong{padding:5px 7px;border-radius:4px;background:#e8efff}
+.adfDocument span{display:flex;align-items:center;gap:6px}
+.adfDocument span::before{content:"";flex:none;width:9px;height:9px;border:1px solid #52668a;border-radius:2px}
+.adfArticleLink{max-width:245px}
 .catalogLink{display:flex;justify-content:flex-end;margin-top:24px;color:#071e59}
 .methodSection{background:#080c13;color:var(--cream)}
 .methodGrid{display:grid;grid-template-columns:1fr 1fr;gap:72px}
